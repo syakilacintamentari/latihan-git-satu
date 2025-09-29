@@ -3,9 +3,12 @@ Daftar menu harian :
 1. Nasi putih
 2. Sayur Asem
 3. Ikan Asin
-4. Sambel Terasi
 -Selasa :
 1. Nasi Uduk
 2. Oreg tempe
 3. Telur dadar
 4. Bala-bala
+-Rabu :
+1. Nasi Goreng
+2. Telur Dadar
+3. Telur Ceplok
